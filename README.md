@@ -31,6 +31,20 @@ This repository currently contains the first complete vertical slice: the respon
 
 ---
 
+<img width="1350" height="639" alt="image" src="https://github.com/user-attachments/assets/bc444a85-0382-4c97-b507-fc5c1ae489df" />
+
+<img width="1350" height="639" alt="image" src="https://github.com/user-attachments/assets/0b0983e7-55d3-4ff9-8336-b003ad9000b4" />
+
+
+<img width="1350" height="639" alt="image" src="https://github.com/user-attachments/assets/281d5d99-83b2-4cc2-90e6-167ab862c020" />
+
+<img width="1350" height="639" alt="image" src="https://github.com/user-attachments/assets/b6113fdf-2e78-4aeb-8a6a-264e51cdf7ff" />
+
+
+
+
+
+
 ## Project objectives
 
 Natural Beauty is designed as a two-sided platform:
