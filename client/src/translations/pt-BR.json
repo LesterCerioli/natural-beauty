@@ -1,0 +1,213 @@
+{
+  "brand": {
+    "name": "Natural Beauty",
+    "tagline": "Beleza, naturalmente."
+  },
+  "nav": {
+    "discover": "Descobrir",
+    "salons": "Salões",
+    "platform": "Plataforma",
+    "forBusiness": "Para salões",
+    "signIn": "Entrar",
+    "getStarted": "Começar agora",
+    "start": "Começar"
+  },
+  "hero": {
+    "badge": "A plataforma de beleza para salões modernos",
+    "title": "Beleza que parece",
+    "titleAccent": "natural.",
+    "subtitle": "Descubra salões unissex e femininos excepcionais no Brasil e nos Estados Unidos — e cuide de cada agendamento em um só lugar, com calma e beleza.",
+    "primaryCta": "Encontrar um salão",
+    "secondaryCta": "Conhecer a plataforma",
+    "ratingLabel": "Nota média 4,9",
+    "ratingHint": "de mais de 2.400 avaliações"
+  },
+  "search": {
+    "label": "Onde você quer se cuidar?",
+    "placeholder": "Busque por cidade, bairro ou salão",
+    "button": "Buscar",
+    "popular": "Populares",
+    "cities": {
+      "saoPaulo": "São Paulo",
+      "rio": "Rio de Janeiro",
+      "newYork": "Nova York",
+      "miami": "Miami"
+    }
+  },
+  "stats": {
+    "salons": "Salões",
+    "salonsValue": "1.200+",
+    "countries": "Países",
+    "countriesValue": "2",
+    "rating": "Nota média",
+    "ratingValue": "4,9",
+    "bookings": "Agendamentos",
+    "bookingsValue": "38 mil+"
+  },
+  "categories": {
+    "eyebrow": "Encontre seu ritual",
+    "title": "Um cuidado para cada tipo de beleza",
+    "subtitle": "De cortes precisos a tratamentos restauradores, filtre pelo que você precisa hoje.",
+    "all": "Todos",
+    "hair": "Cabelo",
+    "barber": "Barbearia",
+    "color": "Coloração",
+    "nails": "Unhas",
+    "skincare": "Estética",
+    "makeup": "Maquiagem"
+  },
+  "featured": {
+    "eyebrow": "Salões em destaque",
+    "title": "Lugares escolhidos a dedo para você se sentir bem",
+    "subtitle": "Uma seleção de estúdios no Brasil e nos Estados Unidos, amados pelo cuidado e pela recepção.",
+    "viewAll": "Ver todos os salões",
+    "empty": "Nenhum salão encontrado. Tente outra cidade ou categoria.",
+    "openNow": "Aberto agora",
+    "closed": "Fechado",
+    "reviews": "{{count}} avaliações",
+    "from": "a partir de",
+    "book": "Agendar"
+  },
+  "platform": {
+    "eyebrow": "Feito para salões",
+    "title": "Gerencie seu salão com calma e clareza",
+    "subtitle": "Natural Beauty é o SaaS completo para equipes que querem passar menos tempo com a administração e mais tempo com os clientes.",
+    "bookingTitle": "Agendamento inteligente",
+    "bookingDesc": "Agenda online, lembretes e um calendário que mantém cada cadeira em sintonia.",
+    "teamTitle": "Equipe e comissões",
+    "teamDesc": "Funções, permissões e relatórios de comissão para cada profissional do salão.",
+    "paymentsTitle": "Pagamentos e relatórios",
+    "paymentsDesc": "Acompanhe receita, serviços e retenção com relatórios claros em BRL ou USD.",
+    "clientsTitle": "Relacionamento com clientes",
+    "clientsDesc": "Histórico, preferências e ferramentas de fidelidade que trazem as pessoas de volta.",
+    "cta": "Começar teste grátis",
+    "note": "Sem cartão de crédito · Configuração em minutos"
+  },
+  "testimonials": {
+    "eyebrow": "Amado por quem vive o salão",
+    "title": "O salão cresce quando os detalhes fluem",
+    "one": "Nossa agenda finalmente respira. Os clientes agendam online, a equipe vê tudo e a nossa energia vai para o cabelo — não para a papelada.",
+    "oneAuthor": "Marina Costa",
+    "oneRole": "Proprietária, Studio Aurora · São Paulo",
+    "two": "A plataforma tem a mesma elegância do nosso espaço. Os relatórios são claros, as comissões são automáticas e os clientes adoram os lembretes.",
+    "twoAuthor": "Olivia Bennett",
+    "twoRole": "Fundadora, The Gilded Mirror · Nova York",
+    "three": "Abrimos nossa segunda unidade em seis meses. A Natural Beauty deixou a operação simples desde o primeiro dia.",
+    "threeAuthor": "Camila Rocha",
+    "threeRole": "Diretora, Casa Verde Beauty · Rio de Janeiro"
+  },
+  "cta": {
+    "eyebrow": "Seu próximo capítulo",
+    "title": "Seu salão merece uma casa bonita online.",
+    "subtitle": "Junte-se aos salões que usam a Natural Beauty para receber clientes, encher a agenda e crescer com confiança.",
+    "primary": "Criar conta do salão",
+    "secondary": "Falar com o time",
+    "trust": "Amado no Brasil e nos Estados Unidos"
+  },
+  "footer": {
+    "tagline": "A plataforma calma e bonita para salões que cuidam de cada detalhe.",
+    "product": "Produto",
+    "company": "Empresa",
+    "support": "Suporte",
+    "discover": "Descobrir salões",
+    "pricing": "Planos",
+    "platform": "Plataforma",
+    "about": "Sobre nós",
+    "careers": "Carreiras",
+    "press": "Imprensa",
+    "help": "Central de ajuda",
+    "contact": "Contato",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "rights": "© 2026 Natural Beauty. Todos os direitos reservados.",
+    "made": "Feito com cuidado para salões do Brasil e dos Estados Unidos."
+  },
+  "toast": {
+    "booking": "O agendamento online do {{salon}} está chegando.",
+    "soon": "Esta área está chegando."
+  },
+  "salon": {
+    "hair": "Cabelo",
+    "barber": "Barbearia",
+    "color": "Coloração",
+    "nails": "Unhas",
+    "skincare": "Estética",
+    "makeup": "Maquiagem"
+  },
+  "countries": {
+    "BR": "Brasil",
+    "US": "Estados Unidos"
+  },
+  "salons": {
+    "title": "Salões",
+    "create": "Criar salão",
+    "edit": "Editar salão",
+    "delete": "Excluir salão",
+    "name": "Nome",
+    "trade_name": "Nome fantasia",
+    "phone": "Telefone",
+    "email": "E-mail",
+    "address": "Endereço",
+    "city": "Cidade",
+    "state": "Estado",
+    "postal_code": "CEP",
+    "status": "Status",
+    "active": "Ativo",
+    "inactive": "Inativo"
+  },
+  "users": {
+    "title": "Usuários/Atendentes",
+    "create": "Criar atendente",
+    "edit": "Editar atendente",
+    "name": "Nome",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "role": "Função",
+    "attendant": "Atendente",
+    "manager": "Gerente",
+    "admin": "Administrador",
+    "is_active": "Ativo"
+  },
+  "services": {
+    "title": "Serviços",
+    "create": "Criar serviço",
+    "edit": "Editar serviço",
+    "name": "Nome",
+    "description": "Descrição",
+    "price": "Preço",
+    "duration": "Duração (min)",
+    "category": "Categoria",
+    "haircut": "Corte masculino",
+    "color": "Coloração",
+    "treatment": "Tratamento",
+    "styling": "Finalização",
+    "is_active": "Ativo"
+  },
+  "appointments": {
+    "title": "Agendamentos",
+    "create": "Agendar horário",
+    "edit": "Editar agendamento",
+    "delete": "Cancelar agendamento",
+    "new_appointment": "Novo agendamento",
+    "client_name": "Nome do cliente",
+    "client_phone": "Telefone do cliente",
+    "client_email": "E-mail do cliente",
+    "service": "Serviço",
+    "attendant": "Atendente",
+    "scheduled_at": "Data e hora",
+    "status": "Status",
+    "scheduled": "Agendado",
+    "completed": "Concluído",
+    "cancelled": "Cancelado",
+    "no_show": "Não compareceu",
+    "notes": "Observações"
+  },
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete_confirm": "Tem certeza de que deseja excluir este item?",
+    "error": "Erro",
+    "success": "Sucesso",
+    "loaded": "Carregado"
+  }
+}

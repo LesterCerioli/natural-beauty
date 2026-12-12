@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="180" viewBox="0 0 560 180" role="img" aria-labelledby="nbLogoTitle nbLogoDesc">
+  <title id="nbLogoTitle">Natural Beauty</title>
+  <desc id="nbLogoDesc">Natural Beauty logo with the nb monogram and serif wordmark.</desc>
+  <rect x="1" y="1" width="558" height="178" rx="28" fill="#FBF7F1" stroke="#EADCCB" stroke-width="2"/>
+  <rect x="30" y="30" width="120" height="120" rx="28" fill="#211B18" stroke="#C9A25E" stroke-width="2"/>
+  <text x="90" y="109" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-style="italic" font-size="56" fill="#E8D3AC" letter-spacing="-1">nb</text>
+  <text x="184" y="107" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="54" fill="#211B18" letter-spacing="0.2">Natural Beauty</text>
+</svg>

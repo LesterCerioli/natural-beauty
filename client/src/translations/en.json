@@ -1,0 +1,213 @@
+{
+  "brand": {
+    "name": "Natural Beauty",
+    "tagline": "Beauty, naturally."
+  },
+  "nav": {
+    "discover": "Discover",
+    "salons": "Salons",
+    "platform": "Platform",
+    "forBusiness": "For business",
+    "signIn": "Sign in",
+    "getStarted": "Get started",
+    "start": "Start"
+  },
+  "hero": {
+    "badge": "The beauty platform for modern salons",
+    "title": "Beauty that feels",
+    "titleAccent": "natural.",
+    "subtitle": "Discover exceptional unisex and feminine salons across Brazil and the United States — and manage every appointment in one calm, beautiful place.",
+    "primaryCta": "Find a salon",
+    "secondaryCta": "Explore the platform",
+    "ratingLabel": "4.9 average rating",
+    "ratingHint": "from 2,400+ reviews"
+  },
+  "search": {
+    "label": "Where would you like to glow?",
+    "placeholder": "Search by city, neighborhood or salon",
+    "button": "Search",
+    "popular": "Popular",
+    "cities": {
+      "saoPaulo": "São Paulo",
+      "rio": "Rio de Janeiro",
+      "newYork": "New York",
+      "miami": "Miami"
+    }
+  },
+  "stats": {
+    "salons": "Salons",
+    "salonsValue": "1,200+",
+    "countries": "Countries",
+    "countriesValue": "2",
+    "rating": "Average rating",
+    "ratingValue": "4.9",
+    "bookings": "Bookings made",
+    "bookingsValue": "38k+"
+  },
+  "categories": {
+    "eyebrow": "Find your ritual",
+    "title": "A service for every kind of beauty",
+    "subtitle": "From precision cuts to restorative skincare, filter by what you need today.",
+    "all": "All",
+    "hair": "Hair",
+    "barber": "Barber",
+    "color": "Color",
+    "nails": "Nails",
+    "skincare": "Skincare",
+    "makeup": "Makeup"
+  },
+  "featured": {
+    "eyebrow": "Featured salons",
+    "title": "Handpicked places to feel your best",
+    "subtitle": "A curated mix of studios in Brazil and the United States, loved for their craft and their welcome.",
+    "viewAll": "View all salons",
+    "empty": "No salons match your search yet. Try another city or category.",
+    "openNow": "Open now",
+    "closed": "Closed",
+    "reviews": "{{count}} reviews",
+    "from": "from",
+    "book": "Book"
+  },
+  "platform": {
+    "eyebrow": "Built for salons",
+    "title": "Run your salon with calm and clarity",
+    "subtitle": "Natural Beauty is the all-in-one SaaS for teams that want to spend less time on admin and more time with clients.",
+    "bookingTitle": "Smart booking",
+    "bookingDesc": "Online scheduling, reminders and a calendar that keeps every chair in sync.",
+    "teamTitle": "Team & commissions",
+    "teamDesc": "Roles, permissions and commission reports for every professional in your salon.",
+    "paymentsTitle": "Payments & reports",
+    "paymentsDesc": "Track revenue, services and retention with clear reports in BRL or USD.",
+    "clientsTitle": "Client relationships",
+    "clientsDesc": "Client history, preferences and loyalty tools that bring people back.",
+    "cta": "Start your free trial",
+    "note": "No credit card required · Set up in minutes"
+  },
+  "testimonials": {
+    "eyebrow": "Loved by owners",
+    "title": "Salons grow when the details feel effortless",
+    "one": "Our agenda finally breathes. Clients book online, the team sees everything, and we spend our energy on the hair — not the paperwork.",
+    "oneAuthor": "Marina Costa",
+    "oneRole": "Owner, Studio Aurora · São Paulo",
+    "two": "The platform feels as elegant as our space. Reports are clear, commissions are automatic, and our clients love the reminders.",
+    "twoAuthor": "Olivia Bennett",
+    "twoRole": "Founder, The Gilded Mirror · New York",
+    "three": "We opened our second unit in six months. Natural Beauty made the operations feel simple from day one.",
+    "threeAuthor": "Camila Rocha",
+    "threeRole": "Director, Casa Verde Beauty · Rio de Janeiro"
+  },
+  "cta": {
+    "eyebrow": "Your next chapter",
+    "title": "Your salon deserves a beautiful home online.",
+    "subtitle": "Join the salons using Natural Beauty to welcome clients, fill the agenda and grow with confidence.",
+    "primary": "Create your salon account",
+    "secondary": "Talk to our team",
+    "trust": "Loved in Brazil and the United States"
+  },
+  "footer": {
+    "tagline": "The calm, beautiful platform for salons that care about every detail.",
+    "product": "Product",
+    "company": "Company",
+    "support": "Support",
+    "discover": "Discover salons",
+    "pricing": "Pricing",
+    "platform": "Platform",
+    "about": "About us",
+    "careers": "Careers",
+    "press": "Press",
+    "help": "Help center",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "rights": "© 2026 Natural Beauty. All rights reserved.",
+    "made": "Made with care for salons in Brazil and the United States."
+  },
+  "toast": {
+    "booking": "Online booking for {{salon}} is coming soon.",
+    "soon": "This area is coming soon."
+  },
+  "salon": {
+    "hair": "Hair",
+    "barber": "Barber",
+    "color": "Color",
+    "nails": "Nails",
+    "skincare": "Skincare",
+    "makeup": "Makeup"
+  },
+  "countries": {
+    "BR": "Brazil",
+    "US": "United States"
+  },
+  "salons": {
+    "title": "Salons",
+    "create": "Create Salon",
+    "edit": "Edit Salon",
+    "delete": "Delete Salon",
+    "name": "Name",
+    "trade_name": "Trade Name",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "postal_code": "Postal Code",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "users": {
+    "title": "Users/Attendants",
+    "create": "Create Attendant",
+    "edit": "Edit Attendant",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "role": "Role",
+    "attendant": "Attendant",
+    "manager": "Manager",
+    "admin": "Admin",
+    "is_active": "Active"
+  },
+  "services": {
+    "title": "Services",
+    "create": "Create Service",
+    "edit": "Edit Service",
+    "name": "Name",
+    "description": "Description",
+    "price": "Price",
+    "duration": "Duration (min)",
+    "category": "Category",
+    "haircut": "Men's Haircut",
+    "color": "Color",
+    "treatment": "Treatment",
+    "styling": "Styling",
+    "is_active": "Active"
+  },
+  "appointments": {
+    "title": "Appointments",
+    "create": "Schedule Appointment",
+    "edit": "Edit Appointment",
+    "delete": "Cancel Appointment",
+    "new_appointment": "New Appointment",
+    "client_name": "Client Name",
+    "client_phone": "Client Phone",
+    "client_email": "Client Email",
+    "service": "Service",
+    "attendant": "Attendant",
+    "scheduled_at": "Scheduled At",
+    "status": "Status",
+    "scheduled": "Scheduled",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "no_show": "No Show",
+    "notes": "Notes"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete_confirm": "Are you sure you want to delete this item?",
+    "error": "Error",
+    "success": "Success",
+    "loaded": "Loaded"
+  }
+}
